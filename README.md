@@ -1,6 +1,6 @@
 # 🤖 LocalFin AI — Multi-Model AI Assistant
 
-A powerful Perplexity-like AI assistant that supports **multiple AI models** and **9 specialized task modes**. Built with Next.js 15, TypeScript, and Tailwind CSS.
+A powerful Perplexity-like AI assistant and app that works together, to complete whatever tasks you need to complete. OpenClaw on steroids in simple terms. that supports **multiple AI models** and **9 specialized task modes**. Built with Next.js 15, TypeScript, and Tailwind CSS.
 
 ## ✨ Features
 
